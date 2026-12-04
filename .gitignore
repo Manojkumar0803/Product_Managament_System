@@ -1,0 +1,39 @@
+# Build output
+target/
+build/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Docker
+docker-compose.override.yml

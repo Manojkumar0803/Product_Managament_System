@@ -1,0 +1,18 @@
+# Render Blueprint: New + > Blueprint, pick this repo.
+# MySQL is hosted externally (e.g. Railway); fill the secrets in the Render dashboard.
+services:
+  - type: web
+    name: product-management-system
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: DB_URL        # jdbc:mysql://<host>:<port>/<db>?useSSL=true&allowPublicKeyRetrieval=true&serverTimezone=UTC
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: JAVA_OPTS
+        value: -XX:MaxRAMPercentage=75 -Xss512k
