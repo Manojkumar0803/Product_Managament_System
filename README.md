@@ -221,30 +221,33 @@ docker compose down
 
 ## Screenshots
 
-### 1. Dashboard
-<p align="center">
-  <img src="screenshots/dashboard.png" alt="Product Management Dashboard" width="100%">
-</p>
+The following screenshots demonstrate the main features and user interface of the Product Management System.
 
-### 2. Product Management
-<p align="center">
-  <img src="screenshots/products.png" alt="Product Management" width="100%">
-</p>
+### 1. Dashboard
+
+\<p align="center">   \<img src="./screenshots/DashBoard.png" alt="Product Management Dashboard" width="100%"> \</p>
+
+### 2. All Products
+
+\<p align="center">   \<img src="./screenshots/Allproduct.png" alt="All Products" width="100%"> \</p>
 
 ### 3. Add New Product
-<p align="center">
-  <img src="screenshots/add-product.png" alt="Add New Product" width="100%">
-</p>
 
-### 4. Inventory Management
-<p align="center">
-  <img src="screenshots/inventory.png" alt="Inventory Management" width="100%">
-</p>
+\<p align="center">
+&#x20; \<img src="./screenshots/AddProduct.png" alt="Add New Product" width="100%">
+\</p>
 
-### 5. Reports
-<p align="center">
-  <img src="screenshots/reports.png" alt="Product Reports" width="100%">
-</p>
+### 4. Edit Product
+
+\<p align="center">
+&#x20; \<img src="./screenshots/Edit.png" alt="Edit Product" width="100%">
+\</p>
+
+### 5. Delete Product
+
+\<p align="center">
+&#x20; \<img src="./screenshots/Delete.png" alt="Delete Product" width="100%">
+\</p>
 
 ## Future Enhancements
 
