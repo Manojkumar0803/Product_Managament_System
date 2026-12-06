@@ -223,27 +223,27 @@ docker compose down
 
 ### 1. Dashboard
 <p align="center">
-  <img src="./screenshots/DashBoard.png" alt="Dashboard" width="100%">
+  <img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/DashBoard.png" alt="Dashboard" width="100%">
 </p>
 
 ### 2. All Products
 <p align="center">
-  <img src="./screenshots/Allproduct.png" alt="All Products" width="100%">
+  <img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Allproduct.png" alt="All Products" width="100%">
 </p>
 
 ### 3. Add Product
 <p align="center">
-  <img src="./screenshots/AddProduct.png" alt="Add Product" width="100%">
+  <img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/AddProduct.png" alt="Add Product" width="100%">
 </p>
 
 ### 4. Edit Product
 <p align="center">
-  <img src="./screenshots/Edit.png" alt="Edit Product" width="100%">
+  <img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Edit.png" alt="Edit Product" width="100%">
 </p>
 
 ### 5. Delete Product
 <p align="center">
-  <img src="./screenshots/Delete.png" alt="Delete Product" width="100%">
+  <img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Delete.png" alt="Delete Product" width="100%">
 </p>
 ## Future Enhancements
 
