@@ -221,27 +221,27 @@ docker compose down
 
 ## Screenshots
 
-## Screenshots
-
 ### 1. Dashboard
 
-\<a href="./screenshots/DashBoard.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/DashBoard.png" alt="Dashboard" width="100%"> \</a>
+\<a href="./screenshots/DashBoard.png">   \<img src="./screenshots/DashBoard.png" alt="Dashboard" width="100%"> \</a>
 
 ### 2. All Products
 
-\<a href="./screenshots/Allproduct.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Allproduct.png" alt="All Products" width="100%"> \</a>
+\<a href="./screenshots/Allproduct.png">   \<img src="./screenshots/Allproduct.png" alt="All Products" width="100%"> \</a>
 
 ### 3. Add Product
 
-\<a href="./screenshots/AddProduct.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/AddProduct.png" alt="Add Product" width="100%"> \</a>
+\<a href="./screenshots/AddProduct.png">   \<img src="./screenshots/AddProduct.png" alt="Add Product" width="100%"> \</a>
 
 ### 4. Edit Product
 
-\<a href="./screenshots/Edit.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Edit.png" alt="Edit Product" width="100%"> \</a>
+\<a href="./screenshots/Edit.png">   \<img src="./screenshots/Edit.png" alt="Edit Product" width="100%"> \</a>
 
 ### 5. Delete Product
 
-\<a href="./screenshots/Delete.png"> \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Delete.png" alt="Delete Product" width="100%">\</a>
+\<a href="./screenshots/Delete.png">
+&#x20; \<img src="./screenshots/Delete.png" alt="Delete Product" width="100%">
+\</a>
 
 ## Future Enhancements
 
