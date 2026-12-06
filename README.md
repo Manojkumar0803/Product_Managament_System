@@ -223,25 +223,30 @@ docker compose down
 
 ### 1. Dashboard
 
-\<a href="./screenshots/DashBoard.png">   \<img src="./screenshots/DashBoard.png" alt="Dashboard" width="100%"> \</a>
+\<a href="./screenshots/DashBoard.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/DashBoard.png" alt="Dashboard" width="100%"> \</a>
 
 ### 2. All Products
 
-\<a href="./screenshots/Allproduct.png">   \<img src="./screenshots/Allproduct.png" alt="All Products" width="100%"> \</a>
+\<a href="./screenshots/Allproduct.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Allproduct.png" alt="All Products" width="100%"> \</a>
 
 ### 3. Add Product
 
-\<a href="./screenshots/AddProduct.png">   \<img src="./screenshots/AddProduct.png" alt="Add Product" width="100%"> \</a>
+\<a href="./screenshots/AddProduct.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/AddProduct.png" alt="Add Product" width="100%"> \</a>
 
 ### 4. Edit Product
 
-\<a href="./screenshots/Edit.png">   \<img src="./screenshots/Edit.png" alt="Edit Product" width="100%"> \</a>
+\<a href="./screenshots/Edit.png">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Edit.png" alt="Edit Product" width="100%"> \</a>
 
 ### 5. Delete Product
 
-\<a href="./screenshots/Delete.png">
-&#x20; \<img src="./screenshots/Delete.png" alt="Delete Product" width="100%">
-\</a>
+\<a href="./screenshots/Delete.png"> \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/Delete.png" alt="Delete Product" width="100%">\</a>
+<img width="1517" height="727" alt="DashBoard" src="https://github.com/user-attachments/assets/1424b1b7-6039-4115-870c-0b5f76494933" />
+<img width="1535" height="730" alt="Allproduct" src="https://github.com/user-attachments/assets/3d75790a-f035-4287-9daa-9829643a1caf" />
+<img width="1532" height="731" alt="AddProduct" src="https://github.com/user-attachments/assets/f85415f5-381f-40a9-9df3-bc0a9e551475" />
+<img width="1535" height="731" alt="Edit" src="https://github.com/user-attachments/assets/4de431e9-90ad-40df-862c-9e285c5e0da2" />
+<img width="1535" height="727" alt="Delete" src="https://github.com/user-attachments/assets/e62f0e7f-a6a4-4641-82ef-1b827ce5e283" />
+
+
 
 ## Future Enhancements
 
