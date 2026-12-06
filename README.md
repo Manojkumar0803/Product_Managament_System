@@ -1,132 +1,264 @@
 # Product Management System
 
-Full-stack inventory dashboard: **Spring Boot 3 (Java 17) REST API + Spring Data JPA + MySQL**, with a **Bootstrap 5 / vanilla JavaScript** frontend served by the same Spring Boot server.
+## Project Overview
 
-Palette: warm ivory, white, emerald, deep forest green and champagne gold (no purple anywhere).
+The **Product Management System** is a full-stack web application designed to manage products, inventory, stock levels, and product-related reports efficiently.
 
-## 1. Prerequisites
-- JDK 17 or newer
-- Maven 3.8+ (or use the Maven bundled in Eclipse / IntelliJ / VS Code)
-- MySQL 8 (+ MySQL Workbench, optional)
-- Internet access in the browser (Bootstrap, Bootstrap Icons and the Inter font load from a CDN)
+The application provides an interactive dashboard where users can add, view, update, delete, search, and manage products. It uses Spring Boot for backend development, MySQL for database management, and Bootstrap 5 with JavaScript for the frontend.
 
-## 2. Create and configure the database
-The app creates the database and table automatically (`createDatabaseIfNotExist=true` + `ddl-auto=update`). You only need a MySQL user.
+## Key Features
 
-1. Start MySQL.
-2. *(Optional)* In MySQL Workbench run `database/schema.sql` to create `product_management_db` and the `Products` table, and `database/sample_data.sql` for demo rows.
-3. Set your MySQL credentials. Defaults in `src/main/resources/application.properties` are `root` / `root`. Either edit the file or set environment variables:
+- Interactive dashboard with product statistics.
+- Add new products with validation.
+- Display all available products.
+- Update existing product information.
+- Delete products.
+- Search products by name.
+- Filter products by category and stock status.
+- Sort products by name and price.
+- Inventory and stock management.
+- Automatic stock status calculation.
+- Category-wise product reports.
+- Price-wise product reports.
+- Stock-wise product reports.
+- Pagination and configurable display settings.
+- RESTful API integration.
+- MySQL database connectivity.
 
-| Variable | Default |
+## Technologies Used
+
+| Category | Technologies |
 |---|---|
-| `DB_URL` | `jdbc:mysql://localhost:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC` |
-| `DB_USERNAME` | `root` |
-| `DB_PASSWORD` | `root` |
-| `SERVER_PORT` | `8080` |
+| Frontend | HTML5, CSS3, Bootstrap 5, JavaScript |
+| Backend | Java 17, Spring Boot 3 |
+| ORM | Spring Data JPA, Hibernate |
+| Database | MySQL 8 |
+| Testing | JUnit, MockMvc, H2 |
+| Build Tool | Maven |
+| API Testing | Postman |
+| Version Control | Git and GitHub |
+| Deployment | Render, Railway MySQL |
+| Containerization | Docker |
 
-Table `Products`: `ProductID` INT PK auto-increment, `ProductName` VARCHAR(100) NOT NULL, `Category` VARCHAR(100) NOT NULL, `Description` VARCHAR(500) NULL, `Price` DECIMAL(10,2) NOT NULL, `Quantity` INT NOT NULL, `StockStatus` VARCHAR(20) NOT NULL, `CreatedAt` TIMESTAMP auto-generated.
+## Application Modules
 
-## 3. Run the application
+### 1. Dashboard
+- Displays total products.
+- Shows inventory value.
+- Displays stock statistics.
+- Provides recently added products.
 
-**Command line**
+### 2. Product Management
+- Add products.
+- View product details.
+- Update product information.
+- Delete products.
+- Search and filter products.
+
+### 3. Inventory Management
+- Monitor available quantities.
+- Update stock quantities.
+- Identify low-stock products.
+- View category summaries.
+
+### 4. Reports
+- Category-wise reports.
+- Price-wise reports.
+- Stock-wise reports.
+
+### 5. Settings
+- Change display currency.
+- Configure rows per page.
+
+## Database Configuration
+
+The application uses MySQL 8 as its database.
+
+**Database Name:** `product_management_db`
+
+**Table Name:** `Products`
+
+### Database Fields
+
+| Field | Data Type |
+|---|---|
+| ProductID | INT (Primary Key) |
+| ProductName | VARCHAR(100) |
+| Category | VARCHAR(100) |
+| Description | VARCHAR(500) |
+| Price | DECIMAL(10,2) |
+| Quantity | INT |
+| StockStatus | VARCHAR(20) |
+| CreatedAt | TIMESTAMP |
+
+The database and tables are automatically created using Spring Boot and Hibernate configuration.
+
+### Environment Variables
+
+Configure the following variables before running the application:
+
+| Variable | Description |
+|---|---|
+| DB_URL | MySQL database connection URL |
+| DB_USERNAME | Database username |
+| DB_PASSWORD | Database password |
+| SERVER_PORT | Application port (default 8080) |
+
+Never upload actual database passwords or private credentials to GitHub.
+
+## Installation and Execution
+
+### Prerequisites
+
+- Java JDK 17 or newer.
+- Maven 3.8 or newer.
+- MySQL 8.
+- Git.
+- IDE (Eclipse, IntelliJ IDEA, or VS Code).
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Manojkumar0803/Product_Managament_System.git
+```
+
+### Step 2: Navigate to the Project
+
+```bash
+cd Product_Managament_System
+```
+
+### Step 3: Configure MySQL
+
+Start your MySQL server and configure your database credentials in:
+
+`src/main/resources/application.properties`
+
+Alternatively, configure the environment variables.
+
+### Step 4: Build the Application
+
+```bash
+mvn clean install
+```
+
+### Step 5: Run the Application
+
 ```bash
 mvn spring-boot:run
-# or
-mvn clean package && java -jar target/product-management-system-1.0.0.jar
-```
-Then open <http://localhost:8080>.
-
-**IntelliJ IDEA** — File → Open → select the project folder (the `pom.xml`) → wait for Maven import → open `ProductManagementApplication.java` → click the green Run arrow. Set `DB_PASSWORD` under Run → Edit Configurations → Environment variables if needed.
-
-**Eclipse** — File → Import → Maven → Existing Maven Projects → select the folder → right-click the project → Run As → Java Application (choose `ProductManagementApplication`), or Run As → Maven build… with goal `spring-boot:run`.
-
-**VS Code** — install the *Extension Pack for Java* and *Spring Boot Extension Pack* → open the folder → open `ProductManagementApplication.java` → Run (or use the Spring Boot Dashboard).
-
-## 4. Pages
-| Page | Content |
-|---|---|
-| `index.html` | Dashboard: 4 statistic cards, recent-products table (search, category/status filters, price/name sort, pagination, view/edit/delete) |
-| `products.html` | All products; **Add New Product** form at `products.html#add` |
-| `inventory.html` | Stock levels with quick quantity update, plus Categories summary (`#categories`) |
-| `reports.html` | Category-wise, price-wise and stock-wise reports |
-
-Settings (sidebar) lets you change display currency (default INR) and rows per page; stored in the browser only.
-
-## 5. Project structure
-```
-src/main/java/com/example/productmanagement
-  ProductManagementApplication.java
-  controller/ProductController.java          Layer 1 - REST
-  service/ProductService.java, ProductServiceImpl.java   Layer 2 - business logic
-  repository/ProductRepository.java          Layer 3 - Spring Data JPA
-  entity/Product.java                        Layer 4 - maps to MySQL table Products
-  dto/ProductDTO.java, DashboardStatsDTO.java
-  exception/ResourceNotFound..., DuplicateProduct..., InvalidRequest..., GlobalExceptionHandler
-  config/WebConfig.java
-src/main/resources/application.properties
-src/main/resources/static/  index.html products.html reports.html inventory.html css/style.css js/{app,products,reports,inventory}.js
-src/test/java/.../ProductApiIntegrationTest.java   MockMvc tests (H2 in-memory, no MySQL needed)
-database/   schema.sql, sample_data.sql
-docs/       API.md, Product-Management.postman_collection.json
 ```
 
-## 6. API summary (details and sample JSON in `docs/API.md`)
-| Operation | Method | Endpoint | Status |
-|---|---|---|---|
-| ProductAdd | POST | `/api/v1/products` | 201 |
-| ProductDisplay | GET | `/api/v1/products` | 200 |
-| ProductGetId | GET | `/api/v1/products/{id}` | 200 |
-| ProductUpdate | PUT | `/api/v1/products/{id}` | 200 |
-| ProductDelete | DELETE | `/api/v1/products/{id}` | 204 |
-| Category report | GET | `/api/v1/products/reports/category?category=` | 200 |
-| Price report | GET | `/api/v1/products/reports/price?minPrice=&maxPrice=` | 200 |
-| Stock report | GET | `/api/v1/products/reports/stock?status=` | 200 |
-| Search | GET | `/api/v1/products/search?name=` | 200 |
-| *(extra)* Stats / categories | GET | `/api/v1/products/stats`, `/categories` | 200 |
+### Step 6: Open the Application
 
-Errors: 400 invalid data, 404 unknown ID, 409 duplicate (same name in same category, on create and update), 500 generic server/database error.
+Open your browser and visit:
 
-## 7. Testing
+```text
+http://localhost:8080
+```
 
-**Automated** — `mvn test` runs `ProductApiIntegrationTest` (create, list, get, update, delete, validation, duplicates, stock-status boundaries 0/1/10/11, reports, search, invalid parameters, dashboard/inventory-value calculation). It uses an in-memory H2 database, so MySQL is not required for the tests.
+## REST API Endpoints
 
-**Postman**
-1. Import `docs/Product-Management.postman_collection.json` (collection variable `baseUrl` = `http://localhost:8080`).
-2. Run in order: *1 Add* (201) → *2 Display all* → *3 Get by ID* (adjust the ID if not 1) → *4 Update* → *6–9 Reports/Search* → *10 Stats* → *5 Delete* (204).
-3. Negative cases `N1`–`N5` should return 400, 409, 404, 400, 400.
-4. Verify in MySQL Workbench: `SELECT * FROM product_management_db.Products;` — rows match the API, and a deleted product disappears.
+Base URL: `/api/v1/products`
 
-**Checklist** — add · list · get by ID · update · delete · category / price / stock reports · search · invalid input (400) · duplicate (409) · automatic stock status · inventory value `SELECT SUM(Price*Quantity) FROM Products;` equals the dashboard card.
+| HTTP Method | Endpoint | Operation |
+|---|---|---|
+| POST | `/api/v1/products` | Add Product |
+| GET | `/api/v1/products` | Display Products |
+| GET | `/api/v1/products/{id}` | Get Product by ID |
+| PUT | `/api/v1/products/{id}` | Update Product |
+| DELETE | `/api/v1/products/{id}` | Delete Product |
+| GET | `/api/v1/products/search?name=` | Search Products |
+| GET | `/api/v1/products/categories` | Get Categories |
+| GET | `/api/v1/products/stats` | Dashboard Statistics |
+| GET | `/api/v1/products/reports/category` | Category Report |
+| GET | `/api/v1/products/reports/price` | Price Report |
+| GET | `/api/v1/products/reports/stock` | Stock Report |
 
-## 8. Design notes
-- Stock status is computed on the server only; `productId`, `stockStatus`, `createdAt` in request bodies are ignored.
-- Validation runs twice: Bean Validation on the DTO (`@NotBlank`, `@NotNull`, `@Size`, `@DecimalMin`, `@Min`, `@Digits`) and again in the service layer.
-- Prices are `BigDecimal` / `DECIMAL(10,2)`.
-- Column names are kept exactly as specified via `PhysicalNamingStrategyStandardImpl`.
-- `ddl-auto=update` is for development; use migrations (Flyway/Liquibase) for production.
+### Validation and Error Handling
 
-## Docker
+- HTTP 400 – Invalid input data.
+- HTTP 404 – Product not found.
+- HTTP 409 – Duplicate product.
+- HTTP 500 – Internal server or database error.
+
+## Testing
+
+The project includes automated integration tests using:
+
+- JUnit.
+- Spring MockMvc.
+- H2 in-memory database.
+
+Run the tests using:
 
 ```bash
-cp .env.example .env          # optional: set MYSQL_ROOT_PASSWORD, APP_PORT
-docker compose up --build     # app + MySQL -> http://localhost:8080
-docker compose down           # stop (add -v to also delete the DB volume)
+mvn test
 ```
 
-The image is a multi-stage build (Maven build → slim JRE 17, non-root user). To run only the app image against your own MySQL:
+Postman can also be used to test all REST API endpoints.
+
+Import the collection available in:
+
+`docs/Product-Management.postman_collection.json`
+
+## Docker Deployment
+
+Build and start the application using:
 
 ```bash
-docker build -t product-management-system .
-docker run -p 8080:8080 -e DB_URL="jdbc:mysql://host.docker.internal:3306/product_management_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC" -e DB_USERNAME=root -e DB_PASSWORD=root product-management-system
+docker compose up --build
 ```
 
-## Deploy to Render (with Railway MySQL)
+Stop the application using:
 
-1. **Railway**: create a MySQL service and copy the *public* host, port, user, password and database name.
-2. **Render**: push this repo to GitHub, then *New + → Blueprint* (uses `render.yaml`) or *New + → Web Service → Docker*.
-3. Set environment variables in Render:
-   - `DB_URL` = `jdbc:mysql://<railway-host>:<port>/<database>?useSSL=true&allowPublicKeyRetrieval=true&serverTimezone=UTC`
-   - `DB_USERNAME`, `DB_PASSWORD`
-4. Deploy. Tables are created automatically on first start. The container listens on Render's `PORT` automatically.
+```bash
+docker compose down
+```
 
-Note: Render's free tier sleeps when idle, so the first request after a pause is slow.
+## Live Demo
+
+**Deployed Application:** [Add your Render application URL here]
+
+## Screenshots
+
+Application screenshots are available in the `screenshots/` folder.
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Product Management
+![Products](screenshots/products.png)
+
+### Add New Product
+![Add Product](screenshots/add-product.png)
+
+### Inventory Management
+![Inventory](screenshots/inventory.png)
+
+### Reports
+![Reports](screenshots/reports.png)
+
+## Future Enhancements
+
+- User authentication and authorization.
+- Role-based access control.
+- Export reports to PDF and Excel.
+- Advanced inventory analytics.
+- Email notifications for low stock.
+- Improved security and audit logging.
+
+## Author Details
+
+**Name:** Manojkumar Annigeri
+
+**USN:** 4AL24CS123
+
+**GitHub:** [Manojkumar0803](https://github.com/Manojkumar0803)
+
+**Email:** manu08450317@gmail.com
+
+---
+
+**Project:** Product Management System
+
+**Developed using:** Java, Spring Boot, MySQL and Bootstrap 5.
