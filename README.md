@@ -229,7 +229,7 @@ The following screenshots demonstrate the main features and user interface of th
 
 ### 2. All Products
 
-\<p align="center">   \<img src="./screenshots/Allproduct.png" alt="All Products" width="100%"> \</p>
+![All Products].(screenshots/All Products.png)
 
 ### 3. Add New Product
 
