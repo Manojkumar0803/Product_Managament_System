@@ -221,22 +221,30 @@ docker compose down
 
 ## Screenshots
 
-Application screenshots are available in the `screenshots/` folder.
+### 1. Dashboard
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="Product Management Dashboard" width="100%">
+</p>
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 2. Product Management
+<p align="center">
+  <img src="screenshots/products.png" alt="Product Management" width="100%">
+</p>
 
-### Product Management
-![Products](screenshots/products.png)
+### 3. Add New Product
+<p align="center">
+  <img src="screenshots/add-product.png" alt="Add New Product" width="100%">
+</p>
 
-### Add New Product
-![Add Product](screenshots/add-product.png)
+### 4. Inventory Management
+<p align="center">
+  <img src="screenshots/inventory.png" alt="Inventory Management" width="100%">
+</p>
 
-### Inventory Management
-![Inventory](screenshots/inventory.png)
-
-### Reports
-![Reports](screenshots/reports.png)
+### 5. Reports
+<p align="center">
+  <img src="screenshots/reports.png" alt="Product Reports" width="100%">
+</p>
 
 ## Future Enhancements
 
