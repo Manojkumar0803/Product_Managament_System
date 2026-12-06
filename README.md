@@ -225,7 +225,7 @@ The following screenshots demonstrate the main features and user interface of th
 
 ### 1. Dashboard
 
-\<p align="center">   \<img src="./screenshots/DashBoard.png" alt="Product Management Dashboard" width="100%"> \</p>
+\<p align="center">   \<img src="./https://github.com/Manojkumar0803/Product_Managament_System/blob/master/DashBoard.png" alt="Product Management Dashboard" width="100%"> \</p>
 
 ### 2. All Products
 
