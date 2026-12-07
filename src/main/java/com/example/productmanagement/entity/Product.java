@@ -5,6 +5,7 @@ import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+
 import org.hibernate.annotations.CreationTimestamp;
 
 import java.math.BigDecimal;
@@ -37,12 +38,13 @@ public class Product {
     private String stockStatus;
 
     @CreationTimestamp
-    @Column(name = "CreatedAt", updatable = false,
-            columnDefinition = "TIMESTAMP DEFAULT CURRENT_TIMESTAMP")
+    @Column(name = "CreatedAt", updatable = false)
     private LocalDateTime createdAt;
 
     public Product() {
     }
+
+    // Getters and Setters
 
     public Integer getProductId() {
         return productId;
