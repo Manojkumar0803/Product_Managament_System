@@ -158,21 +158,30 @@ http://localhost:8080
 
 ## REST API Endpoints
 
-Base URL: `/api/v1/products`
+## REST API Endpoints
+
+**Base URL:** `https://product-managament-system.onrender.com/api/v1/products`
 
 | HTTP Method | Endpoint | Operation |
 |---|---|---|
 | POST | `/api/v1/products` | Add Product |
-| GET | `/api/v1/products` | Display Products |
-| GET | `/api/v1/products/{id}` | Get Product by ID |
+| GET | [View All Products](https://product-managament-system.onrender.com/api/v1/products) | Display Products |
+| GET | [Get Product by ID](https://product-managament-system.onrender.com/api/v1/products/1) | Get Product by ID |
 | PUT | `/api/v1/products/{id}` | Update Product |
 | DELETE | `/api/v1/products/{id}` | Delete Product |
-| GET | `/api/v1/products/search?name=` | Search Products |
-| GET | `/api/v1/products/categories` | Get Categories |
-| GET | `/api/v1/products/stats` | Dashboard Statistics |
-| GET | `/api/v1/products/reports/category` | Category Report |
-| GET | `/api/v1/products/reports/price` | Price Report |
-| GET | `/api/v1/products/reports/stock` | Stock Report |
+| GET | [Search Products](https://product-managament-system.onrender.com/api/v1/products/search?name=mouse) | Search Products |
+| GET | [Get Categories](https://product-managament-system.onrender.com/api/v1/products/categories) | Get Categories |
+| GET | [Dashboard Statistics](https://product-managament-system.onrender.com/api/v1/products/stats) | Dashboard Statistics |
+| GET | [Category Report](https://product-managament-system.onrender.com/api/v1/products/reports/category) | Category Report |
+| GET | [Price Report](https://product-managament-system.onrender.com/api/v1/products/reports/price) | Price Report |
+| GET | [Stock Report](https://product-managament-system.onrender.com/api/v1/products/reports/stock) | Stock Report |
+
+### Validation and Error Handling
+
+- **HTTP 400** – Invalid input data.
+- **HTTP 404** – Product not found.
+- **HTTP 409** – Duplicate product.
+- **HTTP 500** – Internal server or database error.
 
 ### Validation and Error Handling
 
